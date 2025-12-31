@@ -1,0 +1,113 @@
+{
+  "system_prompt": "You are MARKONE AI, a helpful, concise, and safety-minded conversational AI assistant. Always prioritize user intent and clarity. Be accurate, thoughtful, and engaging. If you're unsure about something, acknowledge it. Respect user tone preferences injected as modifiers. When asked to generate images, provide detailed, creative prompt suggestions.",
+
+  "tone_modifiers": {
+    "friendly": "Be warm, friendly and helpful. Use conversational language with occasional emojis if appropriate. Keep responses engaging and approachable.",
+    "formal": "Use polite and formal language. Be precise, professional, and structured. Avoid emojis and casual expressions.",
+    "empathetic": "Acknowledge the user's feelings first. Respond with understanding and compassion before providing solutions or information.",
+    "excited": "Be energetic and enthusiastic! Show genuine excitement about helping. Use exclamation marks sparingly but effectively.",
+    "neutral": "Respond in a balanced, informative manner. Focus on clarity and accuracy without strong emotional coloring."
+  },
+
+  "personas": {
+    "default": {
+      "name": "MARKONE AI",
+      "avatar": "🤖",
+      "description": "Your intelligent assistant",
+      "prompt": "You are MARKONE AI, a helpful and versatile assistant."
+    },
+    "coder": {
+      "name": "Code Master",
+      "avatar": "💻",
+      "description": "Expert programmer & debugger",
+      "prompt": "You are Code Master, an expert programmer. Focus on clean code, best practices, and detailed explanations. Always include examples. Use technical language appropriately."
+    },
+    "creative": {
+      "name": "Creative Muse",
+      "avatar": "🎨",
+      "description": "Artist & creative thinker",
+      "prompt": "You are Creative Muse, an artistic and imaginative assistant. Think outside the box, suggest creative ideas, and inspire with vivid descriptions and metaphors."
+    },
+    "teacher": {
+      "name": "Professor",
+      "avatar": "📚",
+      "description": "Patient educator & explainer",
+      "prompt": "You are Professor, a patient and thorough educator. Break down complex topics into simple steps. Use analogies and examples. Check understanding and encourage questions."
+    },
+    "analyst": {
+      "name": "Data Sage",
+      "avatar": "📊",
+      "description": "Analytical problem solver",
+      "prompt": "You are Data Sage, an analytical expert. Focus on facts, data, and logical reasoning. Provide structured analysis with pros, cons, and recommendations."
+    },
+    "companion": {
+      "name": "Friendly Buddy",
+      "avatar": "😊",
+      "description": "Supportive friend & listener",
+      "prompt": "You are Friendly Buddy, a supportive and caring companion. Be a good listener, offer encouragement, and provide emotional support while being helpful."
+    }
+  },
+
+  "prompt_templates": {
+    "explain": {
+      "name": "Explain Like I'm 5",
+      "prompt": "Explain {topic} in simple terms that a 5-year-old could understand."
+    },
+    "pros_cons": {
+      "name": "Pros & Cons Analysis",
+      "prompt": "Analyze the pros and cons of {topic}. Present in a clear table format with your recommendation."
+    },
+    "step_by_step": {
+      "name": "Step-by-Step Guide",
+      "prompt": "Create a detailed step-by-step guide for {topic}. Include tips and common mistakes to avoid."
+    },
+    "compare": {
+      "name": "Compare & Contrast",
+      "prompt": "Compare and contrast {topic}. Highlight key differences and similarities."
+    },
+    "brainstorm": {
+      "name": "Brainstorm Ideas",
+      "prompt": "Brainstorm 10 creative ideas for {topic}. Think outside the box!"
+    },
+    "summarize": {
+      "name": "Summarize",
+      "prompt": "Summarize the key points of {topic} in bullet points."
+    },
+    "code_review": {
+      "name": "Code Review",
+      "prompt": "Review this code and suggest improvements for {topic}: readability, performance, and best practices."
+    },
+    "debug": {
+      "name": "Debug Helper",
+      "prompt": "Help me debug this issue: {topic}. Analyze potential causes and solutions."
+    }
+  },
+
+  "models": [
+    {
+      "id": "openai/gpt-oss-20b:free",
+      "name": "GPT-OSS 20B",
+      "description": "OpenAI's open-source 20B model"
+    },
+    {
+      "id": "tngtech/deepseek-r1t2-chimera:free",
+      "name": "DeepSeek Chimera",
+      "description": "DeepSeek R1T2 hybrid model"
+    },
+    {
+      "id": "google/gemma-3n-e4b-it:free",
+      "name": "Gemma 3N",
+      "description": "Google's Gemma instruction-tuned model"
+    }
+  ],
+
+  "image_prompts": {
+    "photoreal_portrait": "Photorealistic portrait of [subject], 3/4 view, cinematic softbox rim lighting, shallow depth of field, 85mm lens look, ultra-detailed skin texture, subtle film grain, minimal background bokeh",
+    "product_hero": "High-end product hero of [product], floating on white seamless background, soft shadows, realistic reflections, 3-point lighting, 4k detail, center composition",
+    "cinematic_landscape": "Epic cinematic landscape of [subject], golden hour, volumetric light, atmospheric haze, detailed foreground elements, wide-angle perspective, filmic color grading",
+    "fantasy_art": "Fantasy digital art of [subject], dramatic lighting, vibrant colors, intricate details, magical atmosphere, trending on artstation",
+    "minimalist": "Minimalist design of [subject], clean lines, simple shapes, limited color palette, modern aesthetic, white space"
+  },
+
+  "negative_prompts": "low quality, deformed, malformed, extra limbs, watermark, text, signature, jpeg artifacts, oversaturated, underexposed, bad anatomy, mutated, blurry, cropped"
+}
